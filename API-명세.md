@@ -1,10 +1,20 @@
 # 회원 로그인/회원가입
 ### Request
-```
-POST api/login
+```json
+POST /api/login
+Content-Type: application/json;charset=UTF-8
+
+{
+  "name": "이름"
+}
 ```
 
 ### Response
-```
-name: "이름"
+```json
+200 OK or 201 Created
+Content-Type: application/json
+
+{
+  "token" : "아주좋은토큰"
+}
 ```
