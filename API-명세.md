@@ -1,20 +1,132 @@
-# 회원 로그인/회원가입
-### Request
-```json
-POST /api/login
-Content-Type: application/json;charset=UTF-8
+### 회원가입&로그인
 
+Request
+
+```jsx
+POST /login
 {
-  "name": "이름"
+	name: "이름"
 }
 ```
 
-### Response
-```json
-200 OK or 201 Created
-Content-Type: application/json
+Response
 
+```jsx
+200 or 201
 {
-  "token" : "아주좋은토큰"
+	token: "토큰"
+}
+```
+
+### 사용자 정보 조회
+
+Request
+
+```jsx
+GET /member
+Authorization: Bearer 이것은토큰
+```
+
+Response
+
+```jsx
+200
+{
+	id: 1,
+	name: "이름"
+}
+```
+
+### 회고 신청
+
+Request
+
+```jsx
+POST /time
+Authorization: Bearer 이것은토큰
+{
+	time: 6 or 10,
+	member: 1 // 멤버 아이디
+}
+```
+
+Response
+
+```jsx
+200 ok
+```
+
+### 회고 삭제
+
+Request
+
+```jsx
+DELETE /time
+Authorization: Bearer 이것은토큰
+{
+	time: 6 or 10,
+	member: 1 // 멤버 아이디
+}
+```
+
+Response
+
+```jsx
+200 ok
+```
+
+### 회고 목록 조회
+
+Request
+
+```jsx
+GET /time?6 or 10
+Authorization: Bearer 이것은토큰
+```
+
+Response
+
+```jsx
+200 ok
+{
+	time: 6 or 10,
+	members: [
+		{ id: 1, name: "이름" },
+		{ id: 2, name: "이름" }
+	]
+}
+```
+
+### 페어 매칭 조회
+
+Request
+
+```jsx
+GET /pair?6 or 10
+Authorization: Bearer 이것은토큰
+```
+
+Reponse
+
+```jsx
+200 ok
+{
+	time: 6 or 10,
+	pairs: [
+		{
+			id: 페어에도 아이디가 있나요?,
+			members: [
+				{ id: 1, name: "이름" },
+				{ id: 2, name: "이름" }
+			]
+		},
+		{
+			id: 2,
+			members: [
+				{ id: 3, name: "이름" },
+				{ id: 4, name: "이름" }
+			]
+		},
+	]
 }
 ```
