@@ -8,7 +8,7 @@
 <br/>
 
 # 프론트엔드
-|나봄(윤보민)|소롱(최솔지)|
-|:-------:|:-------:|
-|<img src="https://avatars.githubusercontent.com/u/63535027?v=4" alt="nabom" width="100" height="100">|<img src="https://avatars.githubusercontent.com/u/52682603?v=4" alt="sorong" width="100" height="100">|
+|소롱(최솔지)|
+|:-------:|
+|<img src="https://avatars.githubusercontent.com/u/52682603?v=4" alt="sorong" width="100" height="100">|
 |[qhals321](https://github.com/qhals321)|[soulgchoi](https://github.com/soulgchoi)|
