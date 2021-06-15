@@ -3,6 +3,7 @@
        @DisplayName("회원 - Controller 테스트")
        @WebMvcTest
        @AutoConfigureRestDocs
+       @import(RestDocsConfiguration.class)
        class MemberControllerTest {
            ...
        }
