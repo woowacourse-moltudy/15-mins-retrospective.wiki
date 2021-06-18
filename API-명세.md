@@ -45,8 +45,8 @@ Request
 POST /time
 Authorization: Bearer 이것은토큰
 {
-	time: 6 or 10,
-	member: 1 // 멤버 아이디
+	conferenceTimeId: 1 or 2 (6 or 10). //회의 시간 아이디
+	memberId: 1 // 멤버 아이디
 }
 ```
 
@@ -64,15 +64,15 @@ Request
 DELETE /time
 Authorization: Bearer 이것은토큰
 {
-	time: 6 or 10,
-	member: 1 // 멤버 아이디
+	conferenceTimeId: 1 or 2 (6 or 10). //회의 시간 아이디
+	memberId: 1 // 멤버 아이디
 }
 ```
 
 Response
 
 ```jsx
-200 ok
+204 noContent
 ```
 
 ### 회고 목록 조회
@@ -80,7 +80,7 @@ Response
 Request
 
 ```jsx
-GET /time?6 or 10
+GET /time/1 or 2 
 Authorization: Bearer 이것은토큰
 ```
 
@@ -89,7 +89,7 @@ Response
 ```jsx
 200 ok
 {
-	time: 6 or 10,
+	conferenceTimeId: 1 or 2, //회의시간 아이디
 	members: [
 		{ id: 1, name: "이름" },
 		{ id: 2, name: "이름" }
