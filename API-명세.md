@@ -37,6 +37,33 @@ Response
 }
 ```
 
+### 회고 시간 조회
+
+Request
+
+```jsx
+GET /time
+Authorization: Bearer 이것은토큰
+```
+
+Response
+
+```jsx
+200 ok
+{
+    [
+        {
+            id: 1,
+            conferenceTime: "18:00:00"
+        },
+        {
+            id: 2,
+            conferenceTime: "22:00:00"
+        }
+    ]
+}
+```
+
 ### 회고 신청
 
 Request
